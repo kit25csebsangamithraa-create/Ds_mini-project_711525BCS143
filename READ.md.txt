@@ -1,0 +1,70 @@
+# 🏦 Banking System (Java)
+
+## 📌 Project Description
+This is a simple Banking System application developed using Java.
+It allows users to perform basic banking operations like inserting transactions, depositing money, withdrawing money, searching transactions, and displaying transaction history.
+
+## 🚀 Features
+- Insert multiple transactions
+- Display all transactions
+- Deposit money
+- Withdraw money
+- Search for a transaction
+- Menu-driven program
+
+## 🛠️ Technologies Used
+- Java (Core Java)
+- Arrays
+- Scanner (for user input)
+
+## ▶️ How to Run
+1. Open your IDE (NetBeans / Eclipse)
+2. Create a new Java project
+3. Add a file named BankingSystem.java
+4. Copy and paste the code
+5. Run the program
+
+## 📋 Menu Options
+1. Insert Transactions
+2. Display Transactions
+3. Deposit
+4. Withdraw
+5. Search Transaction
+6. Exit
+
+## 📷 Sample Output
+--- Banking System Menu ---
+1. Insert Transactions
+2. Display Transactions
+3. Deposit
+4. Withdraw
+5. Search Transaction
+6. Exit
+Enter your choice: 1
+
+Enter number of transactions: 3
+Enter transaction amounts:
+1000
+2000
+1500
+
+## ⚙️ How It Works
+- Transactions are stored in an array
+- Deposit adds a new transaction
+- Withdraw removes a transaction
+- Search finds a specific transaction
+- Display shows all stored values
+
+## 📌 Limitations
+- Fixed array size (100 transactions)
+- No real bank account or balance tracking
+- Console-based application
+
+## 🔮 Future Improvements
+- Add account balance calculation
+- Use database for storage
+- Create GUI (Java Swing / JavaFX)
+- Add login system
+
+## 👩‍💻 Author
+Sangamithra A
